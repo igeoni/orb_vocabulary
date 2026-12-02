@@ -13,14 +13,14 @@ relocalization, from openly licensed public images.
 
 ```bash
 scripts/download.sh                 # -> data/  (resumable)
-scripts/train.sh                    # extract + train L=6 -> data/out/orb_k10L6.bin
-LEVELS="5 6" scripts/train.sh       # several depths
+scripts/train.sh                    # extract + train k=10 L=6 -> data/out/orb_vocab.bin
+L=5 scripts/train.sh                # another depth (delete data/out/orb_vocab.bin first)
 ```
 
 Each step skips work that already exists. Delete `data/*.desc` or `data/out/*` to redo it.
 Training is deterministic (fixed seeds), so the same inputs give the same vocabulary.
 
-Ship `orb_k10L6.openimages.csv` (per-image attribution) together with the vocabulary.
+Ship `orb_vocab.openimages.csv` (per-image attribution) together with the vocabulary.
 
 ## Method
 

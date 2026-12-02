@@ -1,8 +1,7 @@
 # orb_vocabulary
 
 Trains a general-purpose DBoW2 ORB bag-of-words vocabulary for loop closure and
-relocalization, from openly licensed public images. It can replace ORB-SLAM's `ORBvoc`,
-which comes from a GPLv3 project.
+relocalization, from openly licensed public images. 
 
 ## Requirements
 
